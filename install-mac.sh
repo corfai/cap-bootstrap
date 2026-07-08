@@ -98,9 +98,9 @@ for tool in git gh node npm; do
 done
 
 if have npm; then
-  run "npm" npm install -g @corfai/cim-cli
+  run "npm" npm install -g @eve-horizon/cli@latest @corfai/cim-cli@latest
 else
-  echo "npm missing; @corfai/cim-cli install skipped."
+  echo "npm missing; Eve CLI and @corfai/cim-cli install skipped."
 fi
 
 if [[ ! -f "$ssh_key" ]]; then
