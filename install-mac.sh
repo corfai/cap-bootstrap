@@ -98,9 +98,9 @@ for tool in git gh node npm; do
 done
 
 if have npm; then
-  run "npm" npm install -g @eve-horizon/cli@latest @corfai/cim-cli@latest
+  run "npm" npm install -g @eve-horizon/cli@latest @corfai/cim-cli@latest @anthropic-ai/claude-code@latest
 else
-  echo "npm missing; Eve CLI and @corfai/cim-cli install skipped."
+  echo "npm missing; Eve CLI, @corfai/cim-cli, and Claude Code install skipped."
 fi
 
 if [[ ! -f "$ssh_key" ]]; then
@@ -136,7 +136,9 @@ fi
 
 cat <<EOF
 
-Next step:
+Next steps:
   cd "$root_dir"
-  open this repo in Claude Code or Codex and run /bootstrap
+  claude                # start Claude Code in this repo
+  # then, inside Claude, run:  /bootstrap
+  # (see GETTING-STARTED.md for the full first-CIM walkthrough)
 EOF
