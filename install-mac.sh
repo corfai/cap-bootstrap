@@ -66,6 +66,7 @@ run() {
     done
     printf '\n'
   else
+    shift || true
     "$@"
   fi
 }
